@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Nischay Rathi 
+# 👋 Hi, I'm Nisshchaya Rathi 
 
 🌱 Learning, building, and exploring new ideas every day.  
 💻 Passionate about coding, open-source, and collaboration.  
